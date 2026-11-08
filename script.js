@@ -159,12 +159,11 @@ document.querySelectorAll('.skill-card').forEach(card => skillObserver.observe(c
 
 const typingEl    = document.getElementById('typingText');
 const typingWords = [
-  'Medical Student',
+  'Full-Stack Developer',
   'Python Developer',
-  'AI Enthusiast',
-  'Web Developer',
-  'Bot Builder',
-  'Problem Solver',
+  'Bot & Automation Builder',
+  'AI Tools Builder',
+  'Medical Student',
 ];
 
 let wordIndex = 0;

@@ -1749,3 +1749,11 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .lc-str { color: #a3e635; }
 .lc-cm  { color: #555; }
 .lc-fn  { color: #22d3ee; }
+
+.projects-grid .project-card:nth-child(5) { order: 1; } /* NEXRA */
+.projects-grid .project-card:nth-child(1) { order: 2; } /* Exam Platform */
+.projects-grid .project-card:nth-child(6) { order: 3; } /* RENDUX */
+.projects-grid .project-card:nth-child(2) { order: 4; } /* Telegram Bot & Airdrop */
+.projects-grid .project-card:nth-child(4) { order: 5; } /* AI Chat */
+.projects-grid .project-card:nth-child(7) { order: 6; } /* Let's Code */
+.projects-grid .project-card:nth-child(3) { order: 7; } /* Football game, still marked under development */
